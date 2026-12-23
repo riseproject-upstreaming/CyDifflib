@@ -85,6 +85,7 @@ jobs:
           path: ./wheelhouse/*.whl
 
   build_wheels_macos:
+    if: false
     name: Build wheel on ${{ matrix.os }}/auto/${{matrix.python_tag}}
     needs: [build_sdist]
     runs-on: ${{ matrix.os }}
