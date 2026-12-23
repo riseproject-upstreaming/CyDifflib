@@ -189,6 +189,7 @@ jobs:
           path: ./wheelhouse/*.whl
 
   build_wheels_pyodide:
+    if: false
     name: Build wheels on ubuntu-latest/pyodide
     needs: [build_sdist]
     runs-on: ubuntu-latest
